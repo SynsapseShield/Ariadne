@@ -1,0 +1,23 @@
+# Private runtime data (never commit notebook contents or downloaded papers)
+workspace/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.dpapi
+*.key
+*.pem
+*.pfx
+*.env
+.env*
+*credential*
+*secret*
+local-model-validation.json
+hardware-profile.json
+*.bak
+.venv/
+venv/
